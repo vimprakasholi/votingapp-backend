@@ -1,0 +1,7 @@
+export const KOSHI_PROVINCE = "KOSHI";
+export const MADHESH_PROVINCE = "MADHESH";
+export const BAGMATI_PROVINCE = "BAGMATI";
+export const GANDAKI_PROVINCE = "GANDAKI";
+export const LUMBINI_PROVINCE = "LUMBINI";
+export const KARNALI_PROVINCE = "KARNALI";
+export const SUDURPASHCHIM_PROVINCE = "SUDURPASHCHIM";
